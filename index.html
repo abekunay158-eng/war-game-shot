@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Desa Coin - Prototype V1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">🏰</div>
+        <div>
+          <div class="title">DESA COIN</div>
+          <div class="subtitle">Prototype V1</div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat">🪙 <span id="coins">0</span></div>
+        <div class="stat">⭐ <span id="level">1</span></div>
+        <div class="stat">🏠 <span id="houses">0</span></div>
+      </div>
+    </header>
+
+    <main id="game-wrap">
+      <canvas id="game"></canvas>
+      <div id="message" class="message"></div>
+
+      <div class="help">
+        <b>Kumpulkan koin</b> → dekati koin dengan karakter → tekan <b>BANGUN</b> saat cukup.
+      </div>
+
+      <div class="build-panel">
+        <button id="buildHouse" class="build-btn">
+          <span>🏠</span>
+          <span>
+            <b>Bangun Rumah</b>
+            <small>100 🪙</small>
+          </span>
+        </button>
+        <button id="openLand" class="build-btn secondary">
+          <span>🌳</span>
+          <span>
+            <b>Buka Area</b>
+            <small>300 🪙</small>
+          </span>
+        </button>
+      </div>
+
+      <div id="touch-controls" aria-label="Kontrol karakter">
+        <button data-key="up">▲</button>
+        <div>
+          <button data-key="left">◀</button>
+          <button data-key="down">▼</button>
+          <button data-key="right">▶</button>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <span>Prototype game desa 2D</span>
+      <button id="reset">Reset Game</button>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
